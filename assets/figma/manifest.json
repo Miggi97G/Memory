@@ -1,0 +1,1445 @@
+{
+  "source": "https://www.figma.com/design/teDxq4ywNg46iqiWHpHQYM/Memory?node-id=2317-5746",
+  "original": "assets/figma/original/Components.svg",
+  "cards_and_ui": [
+    {
+      "theme": "foods",
+      "card": 1,
+      "side": "front",
+      "file": "assets/figma/cards/foods/01-front.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 1,
+      "side": "back",
+      "file": "assets/figma/cards/foods/01-back.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 2,
+      "side": "front",
+      "file": "assets/figma/cards/foods/02-front.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 2,
+      "side": "back",
+      "file": "assets/figma/cards/foods/02-back.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 3,
+      "side": "front",
+      "file": "assets/figma/cards/foods/03-front.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 3,
+      "side": "back",
+      "file": "assets/figma/cards/foods/03-back.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 4,
+      "side": "front",
+      "file": "assets/figma/cards/foods/04-front.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 4,
+      "side": "back",
+      "file": "assets/figma/cards/foods/04-back.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 5,
+      "side": "front",
+      "file": "assets/figma/cards/foods/05-front.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 5,
+      "side": "back",
+      "file": "assets/figma/cards/foods/05-back.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 6,
+      "side": "front",
+      "file": "assets/figma/cards/foods/06-front.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 6,
+      "side": "back",
+      "file": "assets/figma/cards/foods/06-back.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 7,
+      "side": "front",
+      "file": "assets/figma/cards/foods/07-front.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 7,
+      "side": "back",
+      "file": "assets/figma/cards/foods/07-back.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 8,
+      "side": "front",
+      "file": "assets/figma/cards/foods/08-front.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 8,
+      "side": "back",
+      "file": "assets/figma/cards/foods/08-back.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 9,
+      "side": "front",
+      "file": "assets/figma/cards/foods/09-front.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 9,
+      "side": "back",
+      "file": "assets/figma/cards/foods/09-back.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 10,
+      "side": "front",
+      "file": "assets/figma/cards/foods/10-front.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 10,
+      "side": "back",
+      "file": "assets/figma/cards/foods/10-back.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 11,
+      "side": "front",
+      "file": "assets/figma/cards/foods/11-front.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 11,
+      "side": "back",
+      "file": "assets/figma/cards/foods/11-back.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 12,
+      "side": "front",
+      "file": "assets/figma/cards/foods/12-front.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 12,
+      "side": "back",
+      "file": "assets/figma/cards/foods/12-back.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 13,
+      "side": "front",
+      "file": "assets/figma/cards/foods/13-front.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 13,
+      "side": "back",
+      "file": "assets/figma/cards/foods/13-back.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 14,
+      "side": "front",
+      "file": "assets/figma/cards/foods/14-front.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 14,
+      "side": "back",
+      "file": "assets/figma/cards/foods/14-back.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 15,
+      "side": "front",
+      "file": "assets/figma/cards/foods/15-front.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 15,
+      "side": "back",
+      "file": "assets/figma/cards/foods/15-back.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 16,
+      "side": "front",
+      "file": "assets/figma/cards/foods/16-front.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 16,
+      "side": "back",
+      "file": "assets/figma/cards/foods/16-back.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 17,
+      "side": "front",
+      "file": "assets/figma/cards/foods/17-front.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 17,
+      "side": "back",
+      "file": "assets/figma/cards/foods/17-back.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 18,
+      "side": "front",
+      "file": "assets/figma/cards/foods/18-front.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "foods",
+      "card": 18,
+      "side": "back",
+      "file": "assets/figma/cards/foods/18-back.svg",
+      "width": 122,
+      "height": 122
+    },
+    {
+      "theme": "da-projects",
+      "card": 1,
+      "side": "front",
+      "file": "assets/figma/cards/da-projects/01-front.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 1,
+      "side": "back",
+      "file": "assets/figma/cards/da-projects/01-back.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 2,
+      "side": "front",
+      "file": "assets/figma/cards/da-projects/02-front.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 2,
+      "side": "back",
+      "file": "assets/figma/cards/da-projects/02-back.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 3,
+      "side": "front",
+      "file": "assets/figma/cards/da-projects/03-front.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 3,
+      "side": "back",
+      "file": "assets/figma/cards/da-projects/03-back.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 4,
+      "side": "front",
+      "file": "assets/figma/cards/da-projects/04-front.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 4,
+      "side": "back",
+      "file": "assets/figma/cards/da-projects/04-back.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 5,
+      "side": "front",
+      "file": "assets/figma/cards/da-projects/05-front.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 5,
+      "side": "back",
+      "file": "assets/figma/cards/da-projects/05-back.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 6,
+      "side": "front",
+      "file": "assets/figma/cards/da-projects/06-front.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 6,
+      "side": "back",
+      "file": "assets/figma/cards/da-projects/06-back.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 7,
+      "side": "front",
+      "file": "assets/figma/cards/da-projects/07-front.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 7,
+      "side": "back",
+      "file": "assets/figma/cards/da-projects/07-back.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 8,
+      "side": "front",
+      "file": "assets/figma/cards/da-projects/08-front.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 8,
+      "side": "back",
+      "file": "assets/figma/cards/da-projects/08-back.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 9,
+      "side": "front",
+      "file": "assets/figma/cards/da-projects/09-front.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 9,
+      "side": "back",
+      "file": "assets/figma/cards/da-projects/09-back.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 10,
+      "side": "front",
+      "file": "assets/figma/cards/da-projects/10-front.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 10,
+      "side": "back",
+      "file": "assets/figma/cards/da-projects/10-back.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 11,
+      "side": "front",
+      "file": "assets/figma/cards/da-projects/11-front.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 11,
+      "side": "back",
+      "file": "assets/figma/cards/da-projects/11-back.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 12,
+      "side": "front",
+      "file": "assets/figma/cards/da-projects/12-front.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 12,
+      "side": "back",
+      "file": "assets/figma/cards/da-projects/12-back.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 13,
+      "side": "front",
+      "file": "assets/figma/cards/da-projects/13-front.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 13,
+      "side": "back",
+      "file": "assets/figma/cards/da-projects/13-back.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 14,
+      "side": "front",
+      "file": "assets/figma/cards/da-projects/14-front.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 14,
+      "side": "back",
+      "file": "assets/figma/cards/da-projects/14-back.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 15,
+      "side": "front",
+      "file": "assets/figma/cards/da-projects/15-front.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 15,
+      "side": "back",
+      "file": "assets/figma/cards/da-projects/15-back.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 16,
+      "side": "front",
+      "file": "assets/figma/cards/da-projects/16-front.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 16,
+      "side": "back",
+      "file": "assets/figma/cards/da-projects/16-back.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 17,
+      "side": "front",
+      "file": "assets/figma/cards/da-projects/17-front.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 17,
+      "side": "back",
+      "file": "assets/figma/cards/da-projects/17-back.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 18,
+      "side": "front",
+      "file": "assets/figma/cards/da-projects/18-front.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "da-projects",
+      "card": 18,
+      "side": "back",
+      "file": "assets/figma/cards/da-projects/18-back.svg",
+      "width": 120,
+      "height": 100
+    },
+    {
+      "theme": "gaming",
+      "card": 1,
+      "side": "front",
+      "file": "assets/figma/cards/gaming/01-front.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 1,
+      "side": "back",
+      "file": "assets/figma/cards/gaming/01-back.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 2,
+      "side": "front",
+      "file": "assets/figma/cards/gaming/02-front.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 2,
+      "side": "back",
+      "file": "assets/figma/cards/gaming/02-back.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 3,
+      "side": "front",
+      "file": "assets/figma/cards/gaming/03-front.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 3,
+      "side": "back",
+      "file": "assets/figma/cards/gaming/03-back.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 4,
+      "side": "front",
+      "file": "assets/figma/cards/gaming/04-front.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 4,
+      "side": "back",
+      "file": "assets/figma/cards/gaming/04-back.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 5,
+      "side": "front",
+      "file": "assets/figma/cards/gaming/05-front.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 5,
+      "side": "back",
+      "file": "assets/figma/cards/gaming/05-back.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 6,
+      "side": "front",
+      "file": "assets/figma/cards/gaming/06-front.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 6,
+      "side": "back",
+      "file": "assets/figma/cards/gaming/06-back.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 7,
+      "side": "front",
+      "file": "assets/figma/cards/gaming/07-front.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 7,
+      "side": "back",
+      "file": "assets/figma/cards/gaming/07-back.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 8,
+      "side": "front",
+      "file": "assets/figma/cards/gaming/08-front.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 8,
+      "side": "back",
+      "file": "assets/figma/cards/gaming/08-back.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 9,
+      "side": "front",
+      "file": "assets/figma/cards/gaming/09-front.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 9,
+      "side": "back",
+      "file": "assets/figma/cards/gaming/09-back.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 10,
+      "side": "front",
+      "file": "assets/figma/cards/gaming/10-front.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 10,
+      "side": "back",
+      "file": "assets/figma/cards/gaming/10-back.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 11,
+      "side": "front",
+      "file": "assets/figma/cards/gaming/11-front.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 11,
+      "side": "back",
+      "file": "assets/figma/cards/gaming/11-back.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 12,
+      "side": "front",
+      "file": "assets/figma/cards/gaming/12-front.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 12,
+      "side": "back",
+      "file": "assets/figma/cards/gaming/12-back.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 13,
+      "side": "front",
+      "file": "assets/figma/cards/gaming/13-front.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 13,
+      "side": "back",
+      "file": "assets/figma/cards/gaming/13-back.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 14,
+      "side": "front",
+      "file": "assets/figma/cards/gaming/14-front.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 14,
+      "side": "back",
+      "file": "assets/figma/cards/gaming/14-back.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 15,
+      "side": "front",
+      "file": "assets/figma/cards/gaming/15-front.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 15,
+      "side": "back",
+      "file": "assets/figma/cards/gaming/15-back.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 16,
+      "side": "front",
+      "file": "assets/figma/cards/gaming/16-front.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 16,
+      "side": "back",
+      "file": "assets/figma/cards/gaming/16-back.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 17,
+      "side": "front",
+      "file": "assets/figma/cards/gaming/17-front.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 17,
+      "side": "back",
+      "file": "assets/figma/cards/gaming/17-back.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 18,
+      "side": "front",
+      "file": "assets/figma/cards/gaming/18-front.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "gaming",
+      "card": 18,
+      "side": "back",
+      "file": "assets/figma/cards/gaming/18-back.svg",
+      "width": 105,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 1,
+      "side": "front",
+      "file": "assets/figma/cards/code-vibes/01-front.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 1,
+      "side": "back",
+      "file": "assets/figma/cards/code-vibes/01-back.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 2,
+      "side": "front",
+      "file": "assets/figma/cards/code-vibes/02-front.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 2,
+      "side": "back",
+      "file": "assets/figma/cards/code-vibes/02-back.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 3,
+      "side": "front",
+      "file": "assets/figma/cards/code-vibes/03-front.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 3,
+      "side": "back",
+      "file": "assets/figma/cards/code-vibes/03-back.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 4,
+      "side": "front",
+      "file": "assets/figma/cards/code-vibes/04-front.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 4,
+      "side": "back",
+      "file": "assets/figma/cards/code-vibes/04-back.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 5,
+      "side": "front",
+      "file": "assets/figma/cards/code-vibes/05-front.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 5,
+      "side": "back",
+      "file": "assets/figma/cards/code-vibes/05-back.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 6,
+      "side": "front",
+      "file": "assets/figma/cards/code-vibes/06-front.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 6,
+      "side": "back",
+      "file": "assets/figma/cards/code-vibes/06-back.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 7,
+      "side": "front",
+      "file": "assets/figma/cards/code-vibes/07-front.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 7,
+      "side": "back",
+      "file": "assets/figma/cards/code-vibes/07-back.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 8,
+      "side": "front",
+      "file": "assets/figma/cards/code-vibes/08-front.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 8,
+      "side": "back",
+      "file": "assets/figma/cards/code-vibes/08-back.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 9,
+      "side": "front",
+      "file": "assets/figma/cards/code-vibes/09-front.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 9,
+      "side": "back",
+      "file": "assets/figma/cards/code-vibes/09-back.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 10,
+      "side": "front",
+      "file": "assets/figma/cards/code-vibes/10-front.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 10,
+      "side": "back",
+      "file": "assets/figma/cards/code-vibes/10-back.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 11,
+      "side": "front",
+      "file": "assets/figma/cards/code-vibes/11-front.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 11,
+      "side": "back",
+      "file": "assets/figma/cards/code-vibes/11-back.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 12,
+      "side": "front",
+      "file": "assets/figma/cards/code-vibes/12-front.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 12,
+      "side": "back",
+      "file": "assets/figma/cards/code-vibes/12-back.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 13,
+      "side": "front",
+      "file": "assets/figma/cards/code-vibes/13-front.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 13,
+      "side": "back",
+      "file": "assets/figma/cards/code-vibes/13-back.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 14,
+      "side": "front",
+      "file": "assets/figma/cards/code-vibes/14-front.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 14,
+      "side": "back",
+      "file": "assets/figma/cards/code-vibes/14-back.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 15,
+      "side": "front",
+      "file": "assets/figma/cards/code-vibes/15-front.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 15,
+      "side": "back",
+      "file": "assets/figma/cards/code-vibes/15-back.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 16,
+      "side": "front",
+      "file": "assets/figma/cards/code-vibes/16-front.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 16,
+      "side": "back",
+      "file": "assets/figma/cards/code-vibes/16-back.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 17,
+      "side": "front",
+      "file": "assets/figma/cards/code-vibes/17-front.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 17,
+      "side": "back",
+      "file": "assets/figma/cards/code-vibes/17-back.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 18,
+      "side": "front",
+      "file": "assets/figma/cards/code-vibes/18-front.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "theme": "code-vibes",
+      "card": 18,
+      "side": "back",
+      "file": "assets/figma/cards/code-vibes/18-back.svg",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "ui": "foods-small-buttons",
+      "file": "assets/figma/ui/foods-small-buttons.svg"
+    },
+    {
+      "ui": "foods-exit-button",
+      "file": "assets/figma/ui/foods-exit-button.svg"
+    },
+    {
+      "ui": "da-projects-extra-buttons",
+      "file": "assets/figma/ui/da-projects-extra-buttons.svg"
+    },
+    {
+      "ui": "da-projects-small-buttons",
+      "file": "assets/figma/ui/da-projects-small-buttons.svg"
+    },
+    {
+      "ui": "da-projects-exit-button",
+      "file": "assets/figma/ui/da-projects-exit-button.svg"
+    },
+    {
+      "ui": "gaming-small-buttons",
+      "file": "assets/figma/ui/gaming-small-buttons.svg"
+    },
+    {
+      "ui": "gaming-exit-button",
+      "file": "assets/figma/ui/gaming-exit-button.svg"
+    },
+    {
+      "ui": "code-vibes-small-buttons",
+      "file": "assets/figma/ui/code-vibes-small-buttons.svg"
+    },
+    {
+      "ui": "code-vibes-exit-button",
+      "file": "assets/figma/ui/code-vibes-exit-button.svg"
+    },
+    {
+      "ui": "game-theme-components",
+      "file": "assets/figma/ui/game-theme-components.svg"
+    },
+    {
+      "ui": "chosen-settings-button",
+      "file": "assets/figma/ui/chosen-settings-button.svg"
+    },
+    {
+      "ui": "theme-previews",
+      "file": "assets/figma/ui/theme-previews.svg"
+    },
+    {
+      "ui": "radio-buttons",
+      "file": "assets/figma/ui/radio-buttons.svg"
+    },
+    {
+      "ui": "small-buttons",
+      "file": "assets/figma/ui/small-buttons.svg"
+    },
+    {
+      "ui": "secondary-buttons",
+      "file": "assets/figma/ui/secondary-buttons.svg"
+    },
+    {
+      "ui": "primary-buttons",
+      "file": "assets/figma/ui/primary-buttons.svg"
+    }
+  ],
+  "embedded_images": [
+    {
+      "figma_svg_id": "image0_2317_5746",
+      "file": "assets/figma/images/image-01.png",
+      "sha256": "6ab6b565abd81b5d243d0bfa0e4cca79d12366e262ced32aeb17f5990ab8cca0"
+    },
+    {
+      "figma_svg_id": "image1_2317_5746",
+      "file": "assets/figma/images/image-02.png",
+      "sha256": "6b73a19a0becd9bfe1c99916068322a20819b645247a23e9bb79f58613a17213"
+    },
+    {
+      "figma_svg_id": "image2_2317_5746",
+      "file": "assets/figma/images/image-03.png",
+      "sha256": "875bfcc541bdda69b2e72a08bd502024395fd60ee54757160bbaa9ffb9df68df"
+    },
+    {
+      "figma_svg_id": "image3_2317_5746",
+      "file": "assets/figma/images/image-04.png",
+      "sha256": "cfe90019636e3672bd90688eb811582aebb28091144cd9c54afa033ffe9ae2bd"
+    },
+    {
+      "figma_svg_id": "image4_2317_5746",
+      "file": "assets/figma/images/image-05.png",
+      "sha256": "0c588b6d2f363f1e5240320fa0c4ac479c5ed2086d3762463967cfaea8b0cfc8"
+    },
+    {
+      "figma_svg_id": "image5_2317_5746",
+      "file": "assets/figma/images/image-06.png",
+      "sha256": "4552e528e61a6fd4e19cdbc4acb92d81c74b8e4741b079ec24a31b6040dc60aa"
+    },
+    {
+      "figma_svg_id": "image6_2317_5746",
+      "file": "assets/figma/images/image-07.png",
+      "sha256": "897c56dd70048226012de53ebb2def8a65bf771d04f43ac96b614d24e520d3f3"
+    },
+    {
+      "figma_svg_id": "image7_2317_5746",
+      "file": "assets/figma/images/image-08.png",
+      "sha256": "fc612dacd446f67b265f006cac9d241aace390b904b54e2ab24ceccc36ae75f6"
+    },
+    {
+      "figma_svg_id": "image8_2317_5746",
+      "file": "assets/figma/images/image-09.png",
+      "sha256": "08a90c49f5b1d0b623e7c39d114a2bfa13405c961db8955b0a2e16f8b42adb4b"
+    },
+    {
+      "figma_svg_id": "image9_2317_5746",
+      "file": "assets/figma/images/image-10.png",
+      "sha256": "b9b1b207454024da0a105847fdec6baa84750c97190897d865cea10fa7601bd2"
+    },
+    {
+      "figma_svg_id": "image10_2317_5746",
+      "file": "assets/figma/images/image-11.png",
+      "sha256": "564fc4dbfe94242117b064aa342e7d8e134729697ff9f8b3f91b5d282d6c3293"
+    },
+    {
+      "figma_svg_id": "image11_2317_5746",
+      "file": "assets/figma/images/image-12.png",
+      "sha256": "7b3723fd3c09a10b1a447957101dcb4383e5e778d5c40d1b8e93d40429422ac9"
+    },
+    {
+      "figma_svg_id": "image12_2317_5746",
+      "file": "assets/figma/images/image-13.png",
+      "sha256": "a92a901925a6ebdadb52f0be2aada5ec028a58378ce91993c979859ac6549ad4"
+    },
+    {
+      "figma_svg_id": "image13_2317_5746",
+      "file": "assets/figma/images/image-14.png",
+      "sha256": "6731936ca67c0b76c03f33dd65df8167263ad57c1683dffbcdfe7945c05d0a1e"
+    },
+    {
+      "figma_svg_id": "image14_2317_5746",
+      "file": "assets/figma/images/image-15.png",
+      "sha256": "4cf46d11c530da86f204e1934d6c41cf9b6a692f19cc13520fc0564f8ca6349a"
+    },
+    {
+      "figma_svg_id": "image15_2317_5746",
+      "file": "assets/figma/images/image-16.png",
+      "sha256": "1e72c30062e8fd3850df5e8475220fe944daa46f97569917649a59f99dd63fce"
+    },
+    {
+      "figma_svg_id": "image16_2317_5746",
+      "file": "assets/figma/images/image-17.png",
+      "sha256": "b67a2353fecf0c82a4a08349f1861fb9e29354d289e79bc4b02709cb98fc2a29"
+    },
+    {
+      "figma_svg_id": "image17_2317_5746",
+      "file": "assets/figma/images/image-18.png",
+      "sha256": "bb1bc53a4b54947ace74687e936bd33db086adbf8b13878e5853069ef7da8273"
+    },
+    {
+      "figma_svg_id": "image18_2317_5746",
+      "file": "assets/figma/images/image-19.png",
+      "sha256": "7686a51224cb098f0496f451b288d6ea5b5018992900ac3f70bd35a6b32fb3f0"
+    },
+    {
+      "figma_svg_id": "image19_2317_5746",
+      "file": "assets/figma/images/image-20.png",
+      "sha256": "2d17169fa6ec7abb63573f6f7bfd7d070c6e269751bf2ce19366f0f57b00315e"
+    },
+    {
+      "figma_svg_id": "image20_2317_5746",
+      "file": "assets/figma/images/image-21.png",
+      "sha256": "58514290c97a1b476e2a119b087b3b373541dc9bde35305a31c51b672fae8c71"
+    },
+    {
+      "figma_svg_id": "image21_2317_5746",
+      "file": "assets/figma/images/image-22.png",
+      "sha256": "7cc9b5c9a3e4abe89614c027e791571d84a2198a0647eb79854016f2921a34c9"
+    },
+    {
+      "figma_svg_id": "image22_2317_5746",
+      "file": "assets/figma/images/image-23.png",
+      "sha256": "e9fdfb62b4c0b495214d13f10aefecc3a6767d41c2e86c284b651bd8bcc47103"
+    },
+    {
+      "figma_svg_id": "image23_2317_5746",
+      "file": "assets/figma/images/image-24.png",
+      "sha256": "80f462da38db6c6948a07a32ae4feac2e9258448dc75cad0573b6a6c51f942d3"
+    },
+    {
+      "figma_svg_id": "image24_2317_5746",
+      "file": "assets/figma/images/image-25.png",
+      "sha256": "e675fb1a52ba4c3c2642b18cdbc2dc553f19b28776b349af6bd7ee72c713c485"
+    },
+    {
+      "figma_svg_id": "image25_2317_5746",
+      "file": "assets/figma/images/image-26.png",
+      "sha256": "ef7644f1b80c527411f61bd26a28527199cb7ffec9670258fb3e777f32164ac2"
+    },
+    {
+      "figma_svg_id": "image26_2317_5746",
+      "file": "assets/figma/images/image-27.png",
+      "sha256": "b10df3ae3667468ce42a720df2a57f4f4b6e647b4c6f11501e92c58ef0b924d9"
+    },
+    {
+      "figma_svg_id": "image27_2317_5746",
+      "file": "assets/figma/images/image-28.png",
+      "sha256": "2e5a174d9195aeb2a8f82b3d32c1bd1cff12665fb5c73937df63f627630e88fa"
+    },
+    {
+      "figma_svg_id": "image28_2317_5746",
+      "file": "assets/figma/images/image-29.png",
+      "sha256": "922a4345b0ec6ffc1b703c8d7b7fd1564f66961106387b727c23d13deae86efd"
+    },
+    {
+      "figma_svg_id": "image29_2317_5746",
+      "file": "assets/figma/images/image-30.png",
+      "sha256": "ad06d63f72ff0745bb21ed740dda287cb2a984c0aeda85126321555526bb8c25"
+    },
+    {
+      "figma_svg_id": "image30_2317_5746",
+      "file": "assets/figma/images/image-31.png",
+      "sha256": "9cceeb476c5fe2609b7c2fb4a7d7a1cb04317d28f7907f8d34a12f987bab1df6"
+    },
+    {
+      "figma_svg_id": "image31_2317_5746",
+      "file": "assets/figma/images/image-32.png",
+      "sha256": "3ddf97fb7dd915febc19a1622a4e35cd4979afa65ef22c67587f7eaa62bb01bf"
+    },
+    {
+      "figma_svg_id": "image32_2317_5746",
+      "file": "assets/figma/images/image-33.png",
+      "sha256": "cb0d9339fabc6c344272af4da6acc622db800f178ad1e6937cd824d41f5c2feb"
+    },
+    {
+      "figma_svg_id": "image33_2317_5746",
+      "file": "assets/figma/images/image-34.png",
+      "sha256": "187009b28fc706455c9056307dfa27362dcdfc4474470f97b0c97ed672658fd3"
+    },
+    {
+      "figma_svg_id": "image34_2317_5746",
+      "file": "assets/figma/images/image-35.png",
+      "sha256": "43fb9a3d220e12b72743afe4357f4c7589be2f80f776fbc4fd7cba8db2cd3583"
+    },
+    {
+      "figma_svg_id": "image35_2317_5746",
+      "file": "assets/figma/images/image-36.png",
+      "sha256": "ea6328376eef3c4133741a08f9ce3f1c171043f244cbeb0c02e4cdfaadfd4692"
+    },
+    {
+      "figma_svg_id": "image36_2317_5746",
+      "file": "assets/figma/images/image-37.png",
+      "sha256": "67268efebe40408b20b72d98675c264fb95764f156af74b6952a6dd9a578afe5"
+    },
+    {
+      "figma_svg_id": "image37_2317_5746",
+      "file": "assets/figma/images/image-38.png",
+      "sha256": "43580ebf4e94b4b6ff39033548ea0440543b6246a3e625a87f2f685aea8dd10c"
+    },
+    {
+      "figma_svg_id": "image38_2317_5746",
+      "file": "assets/figma/images/image-39.png",
+      "sha256": "c05c3ae100df420f7589fa042e1e253d4c489d0d3c51b1dc41eecbcce6dc3500"
+    },
+    {
+      "figma_svg_id": "image39_2317_5746",
+      "file": "assets/figma/images/image-40.png",
+      "sha256": "2e96d490a1d84cb521805606a7225175af4b059fad7c08c64ba05251657de3d7"
+    },
+    {
+      "figma_svg_id": "image40_2317_5746",
+      "file": "assets/figma/images/image-41.png",
+      "sha256": "e25aa255eef4abab137d8eff09ffca2058b68c4c0f566b09855c3a17d83b64f5"
+    },
+    {
+      "figma_svg_id": "image41_2317_5746",
+      "file": "assets/figma/images/image-42.png",
+      "sha256": "cf4a9750cb945fe513f23ce2411d616257227b14138e7e5ff9083cb80072b155"
+    },
+    {
+      "figma_svg_id": "image42_2317_5746",
+      "file": "assets/figma/images/image-43.png",
+      "sha256": "16df44b2ea5781427b184c3579af3463f096e52ba1a075e2fa742efee0cf50e1"
+    },
+    {
+      "figma_svg_id": "image43_2317_5746",
+      "file": "assets/figma/images/image-44.png",
+      "sha256": "7e6c9e7a67658e4f7832b0bf67652d3b1aea556025a13a9f49b0642113a5e8be"
+    }
+  ],
+  "notes": "Exported from the original Figma component sheet. Individual card faces use cropped vector nodes and their original dependencies, not regenerated images. Numbering follows left-to-right component order. UI files contain component variant groups. Source assets are intended for the Developer Akademie learning project."
+}
